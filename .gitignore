@@ -6,3 +6,9 @@ legacy/results_notophat/
 .claude/
 __pycache__/
 .matplotlib/
+.venv/
+.ipynb_checkpoints/
+*.pyc
+
+debug_*.png
+result*.png
