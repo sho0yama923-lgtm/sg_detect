@@ -1,0 +1,8 @@
+SGsamples/
+SGmasks/
+results/
+legacy/results_notophat/
+
+.claude/
+__pycache__/
+.matplotlib/
